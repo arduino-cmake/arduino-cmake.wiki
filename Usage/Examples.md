@@ -1,5 +1,3 @@
-# Examples
-
 ## Arduino Examples
 
 One of Arduino's most attractive features is its' great examples.

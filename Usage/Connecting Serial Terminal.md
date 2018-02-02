@@ -1,5 +1,3 @@
-## Connecting Serial Terminal
-
 **Arduino-CMake** has the ability to connect the board through a *serial terminal*, just as you would with **Arduino IDE**.
 
 To do that, you should pass the `SERIAL` parameter to the `generate_arduino_firmware` function.

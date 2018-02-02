@@ -1,5 +1,3 @@
-## Custom Libraries
-
 **Arduino-CMake** allows developers/users to create and use their own custom libraries that could be used later by other programs written with it. Those libraries are always **static**.
 
 ### Creating Custom Libraries

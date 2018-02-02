@@ -1,5 +1,3 @@
-## Arduino-CMake Documentation
-
 Arduino-CMake, as the name suggests, combines the best of both worlds:
 
 1. [Arduino](https://www.arduino.cc/)

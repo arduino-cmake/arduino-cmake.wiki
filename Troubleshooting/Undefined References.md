@@ -1,8 +1,6 @@
-## Undefined References
-
 This page lists all known issues regarding the `undefined references` issue which occurs during project linkage.
 
-### undefined reference to [`](https://github.com/arduino-cmake/arduino-cmake#id1)__cxa_pure_virtual'
+### undefined reference to '`__cxa_pure_virtual`'
 
 An easy fix is to add the following to your firmware source code:
 

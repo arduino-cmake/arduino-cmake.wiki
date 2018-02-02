@@ -1,5 +1,3 @@
-## Arduino Sketches
-
 While programs/executables and libraries are sufficient in most cases, **Arduino** introduced the concept of **Sketches** which combines both into a single structure, usually even a single file.
 
 For **Arduino-CMake**, **Sketches** are indeed a single file having the `.ino` or `.pde` extension.

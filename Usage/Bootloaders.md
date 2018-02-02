@@ -1,5 +1,3 @@
-# Bootloaders
-
 Arduino enables developers not only to upload firmware images, but also *bootloader images*, which, basically, affect the way the board is working internally.
 
 ## What Is A Bootloader?

@@ -1,5 +1,3 @@
-# Build Flags
-
 Since **Arduino-CMake** is kind of a build system for Arduino programs, it can also benefit from *build flags* to set the build's "tone". 
 
 Build Flags modify the output of the build for specific purposes that usually don't exist by default.

@@ -1,5 +1,3 @@
-# 3rd Party Platforms
-
 An Arduino-based platform is a combination of an SDK and some hardware specification.
 
 While Arduino's default/built-in platform is considered the most popular platform, it's certainly not the only available out there. One such platform that became very popular lately is [ESP8266](https://en.wikipedia.org/wiki/ESP8266) and the entire **ESP**-family in general.

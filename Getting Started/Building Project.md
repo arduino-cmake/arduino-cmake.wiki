@@ -1,5 +1,3 @@
-## Building Project
-
 It's important to understand that reloading project's CMake and building its' binaries are 2 different things.
 
 * Reloading CMake means to parse the project's CMake code and create a `make file` that could be built later.

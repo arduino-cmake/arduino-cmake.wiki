@@ -1,5 +1,3 @@
-## Setting Defaults
-
 **Arduino-CMake** makes use of default variable values wherever it can, meaning the user has the ability to define its' own default.
 
 The following variable can be set to define Arduino's SDK path:

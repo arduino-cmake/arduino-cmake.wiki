@@ -1,5 +1,3 @@
-## Uploading Program To Board
-
 As opposed to standard applications, Arduino "executables" can't just run on the host OS, and must be uploaded to a connected board.
 
 To upload your program to the board, you should do several things:

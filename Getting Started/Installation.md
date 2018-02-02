@@ -1,5 +1,3 @@
-## Installation
-
 **Arduino-CMake** is cross-platform yet it requires that some programs will be installed before using it. 
 
 Suggested by its' name, **Arduino-CMake** requires **Arduino** and **CMake** to be installed on your system.

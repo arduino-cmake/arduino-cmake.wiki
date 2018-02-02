@@ -1,5 +1,3 @@
-## Creating Your First Program
-
 Creating a program with **Arduino-CMake** is ridiculously easy. 
 
 First make sure you've fulfilled the requirements for your OS by installing necessary programs.

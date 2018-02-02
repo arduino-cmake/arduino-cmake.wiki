@@ -1,5 +1,3 @@
-## Generating CMake
-
 CMake generation, which occurs when a user *reloads* the cmake code, is the process that creates appropriate `make files` that could later be built by the build toolchain.
 
 CMake generation is triggered by the user using one of the available cmake tools, which executes a set of shell-like commands specific for **cmake**.

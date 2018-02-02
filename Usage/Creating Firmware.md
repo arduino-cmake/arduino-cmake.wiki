@@ -1,5 +1,3 @@
-## Creating Firmware Images
-
 As you've probably seen in the "Creating You First Program" page, creating a program with **Arduino-CMake** usually means creating a *firmware image* from that program.
 
 Arduino is a microcontroller, meaning it has no OS whatsoever, thus is can't run "standard" executables as would **Linux**, **Windows**, etc.

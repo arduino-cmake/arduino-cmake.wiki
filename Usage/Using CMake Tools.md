@@ -1,5 +1,3 @@
-## Using CMake Tools
-
 **CMake** can be used as an external tool (by default) or as a plugin in your IDE.
 The default **CMake** tool actually encapsulates 2 tools in it:
 

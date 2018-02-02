@@ -1,5 +1,3 @@
-## Other
-
 This page refers to various issues that don't have any specific category.
 
 ### Error: attempt to use poisoned "SIG_USART0_RECV"

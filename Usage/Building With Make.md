@@ -1,5 +1,3 @@
-## Make
-
 **make** is a famous build tool used to build `make files`, which also happens to be the output of CMake.
 **make** is a part of **gnu**, specifically **gcc**, so you must have that installed in order to use it.
 
