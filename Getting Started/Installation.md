@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 **Arduino-CMake** is cross-platform yet it requires that some programs will be installed before using it. 
 

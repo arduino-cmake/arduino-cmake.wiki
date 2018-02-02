@@ -1,4 +1,4 @@
-## Using Libraries
+## Arduino Libraries
 
 One of Arduino's most important features, as with any development system, is its' libraries.
 **Arduino-CMake** acknowledges it and attempts to make it as easy as possible for users to include libraries in their program, weather those are Arduino's built-in libraries or 3rd party libraries.

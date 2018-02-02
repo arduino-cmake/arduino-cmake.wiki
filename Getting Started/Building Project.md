@@ -1,4 +1,4 @@
-# Building Project
+## Building Project
 
 It's important to understand that reloading project's CMake and building its' binaries are 2 different things.
 
@@ -9,5 +9,5 @@ Every change in cmake code (which mostly happens in `CMakeLists.txt`) must be re
 Some IDEs immediately inform you when there's a change in CMake so that you'll reload it.
 
 A project depending on **Arduino-CMake** can be built by using either **make** or your IDE's **build tools**.
-To see how it builds with **make**, please head to the appropriate page.
+To see how it builds with **make**, please head to the [[appropriate page|Building-With-Make]].
 

@@ -3,7 +3,7 @@
 CMake generation, which occurs when a user *reloads* the cmake code, is the process that creates appropriate `make files` that could later be built by the build toolchain.
 
 CMake generation is triggered by the user using one of the available cmake tools, which executes a set of shell-like commands specific for **cmake**.
-To see how those tools can be used, please head to the *Using CMake Tools* page under the *Usage* chapter group.
+To see how those tools can be used, please head to the [[Using CMake Tools]] page.
 
 One of the aspects of **CMake Generation** is the generator it's using for the task.
 There a variety of generators available, each having it's unique output `make file`.

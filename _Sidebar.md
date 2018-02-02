@@ -4,17 +4,17 @@
   - **[[License|LICENSE]]**
   - **Getting Started**
     - [[Installation]]
-    - [[Creating First Program|Creating-First-Program]]
-    - [[Building Project|Building-Project]]
-    - [[Generating CMake|Generating-CMake]]
+    - [[Creating First Program]]
+    - [[Building Project]]
+    - [[Generating CMake]]
   - **Usage**
-    - [[Creating Firmware|Creating-Firmware]]
+    - [[Creating Firmware]]
     - [[Uploading Program]]
     - [[Connecting Serial Terminal]]
     - [[Arduino Libraries]]
-    - [[Arduino Examples]]
     - [[Arduino Sketches]]
     - [[Custom Libraries]]
+    - [[Examples]]
     - [[Bootloaders]]
     - [[Setting Build Flags]]
     - [[Building With Make]]

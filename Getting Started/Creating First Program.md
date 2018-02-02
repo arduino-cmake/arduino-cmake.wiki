@@ -40,10 +40,10 @@ Where:
 * `BOARD` is the name of the Arduino board used to run the program.
 * `PORT` is the port at which your Arduino micro-controller is connected to accept uploads.
 
-At last, you should reload CMake's cache using either cmake's built-in tools (See Example) or your IDE.
-Once reloaded - build the project using **make** (See Example) or your IDE. 
+At last, you should reload CMake's cache using either cmake's built-in tools (See [[Using CMake Tools]]) or your IDE.
+Once reloaded - build the project using **make** (See [[Building With Make]]) or your IDE. 
 
 > Note: Generating cmake on **Windows** can be quite hard when doing it manually.
-> Head to the *Generating CMake* page if your'e having problems.
+> Head to the [[Generating CMake]] page if your'e having problems.
 
 **That's it!**
